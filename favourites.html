@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favourite Properties – DreamHome Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Dream<span>Home</span></a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Properties</a>
+                <a href="favourites.html" class="nav-link active">Favourites</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+<div class="nav-actions">
+    <a href="login.html" class="nav-btn nav-btn-outline">Login</a>
+    <a href="signup.html" class="nav-btn nav-btn-primary">Signup</a>
+    <button class="nav-btn nav-btn-outline" id="favourites-btn">
+                    <span class="favourite-count">0</span>
+                    <span>Favourites</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Favourites Header -->
+    <header class="favourites-header">
+        <div class="favourites-header-content">
+            <h1 class="favourites-header-title">Favourite Properties</h1>
+            <p class="favourites-header-subtitle">Your saved dream homes</p>
+        </div>
+    </header>
+
+    <!-- Favourites Section -->
+    <section class="favourites-page" id="favourites-page">
+        <div class="container">
+            <div class="favourites-summary">
+                <span id="favourites-total">0</span> favourite properties
+            </div>
+
+            <div id="favourites-empty" class="favourites-empty" style="display: none;">
+                <p>No favourite properties yet. Browse homes and add them to your wishlist!</p>
+                <a href="index.html" class="btn btn-primary">Browse Properties</a>
+            </div>
+
+            <div class="property-grid" id="favourites-grid">
+                <!-- Favourite property cards injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Dream<span>Home</span></a>
+                <p class="footer-tagline">Premium real estate for modern living.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

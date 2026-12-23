@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details – DreamHome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Dream<span>Home</span></a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Properties</a>
+                <a href="favourites.html" class="nav-link">Favourites</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+<div class="nav-actions">
+    <a href="login.html" class="nav-btn nav-btn-outline">Login</a>
+    <a href="signup.html" class="nav-btn nav-btn-primary">Signup</a>
+    <button class="nav-btn nav-btn-outline" id="favourites-btn">
+                    <span class="favourite-count">0</span>
+                    <span>Favourites</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Property Details Section -->
+    <section class="property-details" id="property-details">
+        <div class="container">
+            <div class="details-header">
+                <a href="index.html" class="back-link">&larr; Back to properties</a>
+                <button class="favourite-btn detail-favourite-btn" id="detail-favourite-btn" aria-label="Toggle favourite">
+                    <span class="heart">&#10084;</span>
+                </button>
+            </div>
+
+            <!-- Error message (shown only when property ID is invalid) -->
+            <div id="details-error" class="details-error" style="display: none;">
+                <p>Sorry, we couldn't find the property you're looking for.</p>
+                <a href="index.html" class="btn btn-primary">Go back to homepage</a>
+            </div>
+
+            <!-- Property details content (shown when property is found) -->
+            <div id="details-content" class="details-content" style="display: none;">
+                <div class="details-gallery">
+                    <img id="details-image" src="" alt="" class="details-image">
+                </div>
+                <div class="details-info">
+                    <div class="details-top">
+                        <div class="details-badges">
+                            <span class="detail-badge">For Sale</span>
+                            <span id="details-type" class="detail-badge"></span>
+                        </div>
+                        <h1 id="details-title" class="details-title"></h1>
+                        <div class="details-location">
+                            <span class="location-icon">&#127968;</span>
+                            <span id="details-location"></span>
+                        </div>
+                    </div>
+
+                    <div class="details-price">
+                        <span id="details-price" class="details-price-value"></span>
+                    </div>
+
+                    <div class="details-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">&#128396;</span>
+                            <span id="details-bedrooms" class="feature-value"></span>
+                            <span class="feature-label">Bedrooms</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">&#10064;</span>
+                            <span id="details-bathrooms" class="feature-value"></span>
+                            <span class="feature-label">Bathrooms</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">&#128765;</span>
+                            <span id="details-area" class="feature-value"></span>
+                            <span class="feature-label">Area</span>
+                        </div>
+                    </div>
+
+                    <div class="details-description">
+                        <h3>About this property</h3>
+                        <p id="details-description"></p>
+                    </div>
+
+                    <div class="details-actions">
+                        <button class="btn btn-primary contact-agent-btn">Contact Agent</button>
+                        <button class="btn btn-outline" id="detail-share-btn">Share</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Dream<span>Home</span></a>
+                <p class="footer-tagline">Premium real estate for modern living.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/property-details.js"></script>
+</body>
+</html>

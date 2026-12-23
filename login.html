@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login – DreamHome Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Dream<span>Home</span></a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Properties</a>
+                <a href="favourites.html" class="nav-link">Favourites</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="login.html" class="nav-btn nav-btn-outline auth-active">Login</a>
+                <a href="signup.html" class="nav-btn nav-btn-primary">Signup</a>
+                <button class="nav-btn nav-btn-outline" id="favourites-btn">
+                    <span class="favourite-count">0</span>
+                    <span>Favourites</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Section -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <h1 class="auth-title">Welcome Back</h1>
+                    <p class="auth-subtitle">Login to your DreamHome account</p>
+                </div>
+
+                <!-- Success Message -->
+                <div id="auth-success" class="auth-success" style="display: none;">
+                    <div class="success-icon">&#10004;</div>
+                    <h3 class="success-title">Login Successful!</h3>
+                    <p class="success-text">Welcome back to DreamHome. Redirecting you to the homepage...</p>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form" novalidate>
+                    <div class="form-group">
+                        <label for="login-email" class="form-label">Email Address</label>
+                        <input type="email" id="login-email" name="email" class="form-input" placeholder="you@example.com">
+                        <span class="form-error" id="login-email-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password" class="form-label">Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="login-password" name="password" class="form-input" placeholder="Enter your password">
+                            <button type="button" class="toggle-password" data-target="login-password">Show</button>
+                        </div>
+                        <span class="form-error" id="login-password-error"></span>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember-me" name="remember-me">
+                            <span>Remember Me</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit-btn">Login</button>
+                </form>
+
+                <div class="auth-footer-text">
+                    Don't have an account? <a href="signup.html" class="auth-link">Sign up</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Dream<span>Home</span></a>
+                <p class="footer-tagline">Premium real estate for modern living.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up – DreamHome Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Dream<span>Home</span></a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Properties</a>
+                <a href="favourites.html" class="nav-link">Favourites</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="login.html" class="nav-btn nav-btn-outline">Login</a>
+                <a href="signup.html" class="nav-btn nav-btn-primary auth-active">Signup</a>
+                <button class="nav-btn nav-btn-outline" id="favourites-btn">
+                    <span class="favourite-count">0</span>
+                    <span>Favourites</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Section -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <h1 class="auth-title">Create Account</h1>
+                    <p class="auth-subtitle">Join DreamHome and find your perfect home</p>
+                </div>
+
+                <!-- Success Message -->
+                <div id="auth-success" class="auth-success" style="display: none;">
+                    <div class="success-icon">&#10004;</div>
+                    <h3 class="success-title">Account Created!</h3>
+                    <p class="success-text">Your account has been created successfully. You can now log in.</p>
+                    <a href="login.html" class="btn btn-primary" style="margin-top: 16px;">Go to Login</a>
+                </div>
+
+                <!-- Signup Form -->
+                <form id="signup-form" class="auth-form" novalidate>
+                    <div class="form-group">
+                        <label for="signup-name" class="form-label">Full Name</label>
+                        <input type="text" id="signup-name" name="name" class="form-input" placeholder="Enter your full name">
+                        <span class="form-error" id="signup-name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-email" class="form-label">Email Address</label>
+                        <input type="email" id="signup-email" name="email" class="form-input" placeholder="you@example.com">
+                        <span class="form-error" id="signup-email-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="signup-phone" name="phone" class="form-input" placeholder="10-digit phone number">
+                        <span class="form-error" id="signup-phone-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password" class="form-label">Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="signup-password" name="password" class="form-input" placeholder="Create a password">
+                            <button type="button" class="toggle-password" data-target="signup-password">Show</button>
+                        </div>
+                        <span class="form-error" id="signup-password-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-confirm-password" class="form-label">Confirm Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="signup-confirm-password" name="confirm-password" class="form-input" placeholder="Re-enter your password">
+                            <button type="button" class="toggle-password" data-target="signup-confirm-password">Show</button>
+                        </div>
+                        <span class="form-error" id="signup-confirm-password-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit-btn">Sign Up</button>
+                </form>
+
+                <div class="auth-footer-text">
+                    Already have an account? <a href="login.html" class="auth-link">Login</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Dream<span>Home</span></a>
+                <p class="footer-tagline">Premium real estate for modern living.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

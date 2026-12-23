@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamHome – Real Estate Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Dream<span>Home</span></a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">Properties</a>
+                <a href="favourites.html" class="nav-link">Favourites</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+<div class="nav-actions">
+    <a href="login.html" class="nav-btn nav-btn-outline">Login</a>
+    <a href="signup.html" class="nav-btn nav-btn-primary">Signup</a>
+    <button class="nav-btn nav-btn-outline" id="favourites-btn">
+                    <span class="favourite-count">0</span>
+                    <span>Favourites</span>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Find your dream home</span>
+                <h1 class="hero-title">Premium Properties<br>for Modern Living</h1>
+                <p class="hero-text">Discover beautifully designed homes in the best locations. Start your search today.</p>
+                <div class="hero-search">
+                    <form id="search-form" class="search-form">
+                        <div class="search-input-group">
+                            <input type="text" id="search-input" class="search-input" placeholder="Search by location, city or neighbourhood">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=80" alt="Modern living room" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Listings -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-text">Handpicked homes just for you</p>
+                <a href="#" class="view-all">View all properties &rarr;</a>
+            </div>
+
+            <!-- Property Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label class="filter-label">Search Location</label>
+                    <input type="text" id="filter-location" class="filter-input" placeholder="City or neighbourhood">
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Property Type</label>
+                    <select id="filter-type" class="filter-select">
+                        <option value="">All Types</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="Villa">Villa</option>
+                        <option value="House">House</option>
+                        <option value="Plot">Plot</option>
+                    </select>
+                </div>
+
+                <div class="filter-group price-range">
+                    <label class="filter-label">Price Range</label>
+                    <div class="price-inputs">
+                        <input type="number" id="filter-min-price" class="filter-input filter-input-sm" placeholder="Min">
+                        <span class="price-separator">–</span>
+                        <input type="number" id="filter-max-price" class="filter-input filter-input-sm" placeholder="Max">
+                    </div>
+                    <span id="price-error" class="form-error"></span>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Bedrooms</label>
+                    <select id="filter-bedrooms" class="filter-select">
+                        <option value="">Any</option>
+                        <option value="1">1+ Bed</option>
+                        <option value="2">2+ Bed</option>
+                        <option value="3">3+ Bed</option>
+                        <option value="4">4+ Bed</option>
+                    </select>
+                </div>
+
+                <div class="filter-actions">
+                    <button type="button" id="btn-search" class="btn btn-primary">Search</button>
+                    <button type="button" id="btn-clear" class="btn btn-outline">Clear Filters</button>
+                </div>
+            </div>
+
+            <!-- Search Results Summary -->
+            <div class="search-results" id="search-results">
+                <span id="results-count">6</span> properties found
+            </div>
+
+            <!-- No Results Message -->
+            <div id="no-results" class="no-results" style="display: none;">
+                <p>No properties found matching your criteria.</p>
+            </div>
+
+            <div class="property-grid" id="property-grid">
+                <!-- Property cards injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Agent Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2 class="contact-title">Have a question?</h2>
+                <p class="contact-text">Speak with one of our experienced agents today.</p>
+                <a href="contact.html" class="btn btn-primary">Contact an Agent</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Dream<span>Home</span></a>
+                <p class="footer-tagline">Premium real estate for modern living.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
